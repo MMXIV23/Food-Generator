@@ -1,0 +1,150 @@
+:root {
+    --primary-color: #ff9f43;
+    --secondary-color: #2e86de;
+    --accent-color: #1dd1a1;
+    --bg-color: #f7f1e3;
+    --text-color: #2c3e50;
+    --card-bg: #ffffff;
+    --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    max-width: 600px;
+    width: 100%;
+    text-align: center;
+}
+
+header {
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 1.1rem;
+    color: #576574;
+}
+
+.meal-card {
+    background-color: var(--card-bg);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: var(--shadow);
+    margin-bottom: 30px;
+    min-height: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    transition: transform 0.3s ease;
+}
+
+.meal-card:hover {
+    transform: translateY(-5px);
+}
+
+.meal-card h2 {
+    color: var(--primary-color);
+    margin-bottom: 15px;
+    font-size: 1.8rem;
+}
+
+.meal-card h3 {
+    font-size: 1.2rem;
+    margin: 15px 0 10px;
+    border-bottom: 2px solid var(--bg-color);
+    padding-bottom: 5px;
+    text-align: left;
+}
+
+.meal-card ul {
+    list-style-type: none;
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.meal-card li {
+    padding: 5px 0;
+    position: relative;
+    padding-left: 20px;
+}
+
+.meal-card li::before {
+    content: '•';
+    color: var(--accent-color);
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+}
+
+.meal-card p.description {
+    font-style: italic;
+    color: #576574;
+    text-align: left;
+}
+
+.placeholder-text {
+    color: #8395a7;
+    font-size: 1.2rem;
+}
+
+.controls button {
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 1.2rem;
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: var(--shadow);
+    transition: all 0.2s ease;
+    font-weight: bold;
+}
+
+.controls button:hover {
+    background-color: #ffb142;
+    transform: scale(1.05);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.controls button:active {
+    transform: scale(0.98);
+}
+
+footer {
+    margin-top: 40px;
+    font-size: 0.9rem;
+    color: #8395a7;
+}
+
+/* Responsive adjustments */
+@media (max-width: 480px) {
+    header h1 {
+        font-size: 2rem;
+    }
+    
+    .meal-card {
+        padding: 20px;
+    }
+}
